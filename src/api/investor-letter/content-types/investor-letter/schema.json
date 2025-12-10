@@ -1,0 +1,58 @@
+{
+  "kind": "collectionType",
+  "collectionName": "investor_letters",
+  "info": {
+    "singularName": "investor-letter",
+    "pluralName": "investor-letters",
+    "displayName": "Investor Letter"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "default": "Investor Letter"
+    },
+    "period": {
+      "type": "enumeration",
+      "enum": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ]
+    },
+    "year": {
+      "type": "string"
+    },
+    "attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "tags": {
+      "type": "component",
+      "component": "shared.tag-item",
+      "repeatable": true
+    },
+    "publishDate": {
+      "type": "date"
+    },
+    "companies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::company.company",
+      "mappedBy": "investor_letters"
+    }
+  }
+}

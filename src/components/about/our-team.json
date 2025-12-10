@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_about_our_teams",
+  "info": {
+    "displayName": "Intro List"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

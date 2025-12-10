@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "giftsite_homes",
+  "info": {
+    "singularName": "giftsite-home",
+    "pluralName": "giftsite-homes",
+    "displayName": "Giftsite Home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "offering": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "latestNews": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "latestInsight": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "partner": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "giftCity": {
+      "type": "component",
+      "component": "gift-city.gift-city",
+      "repeatable": false
+    }
+  }
+}

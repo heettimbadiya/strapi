@@ -1,0 +1,48 @@
+{
+  "name": "strapi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Strapi application",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.27.0",
+    "@strapi/plugin-seo": "^2.0.8",
+    "@strapi/plugin-users-permissions": "5.27.0",
+    "@strapi/provider-upload-aws-s3": "^5.30.0",
+    "@strapi/strapi": "^5.27.0",
+    "ajv": "^8.17.1",
+    "ajv-draft-04": "^1.0.0",
+    "pg": "^8.8.0",
+    "pg-connection-string": "^2.9.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "sharp": "^0.34.5",
+    "strapi-phone-validator-5": "^1.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "fab820db-4740-4495-a9e3-d2a681d2d571",
+    "installId": "131e7ae82d989d9bb6f79369200ab7baeff59d3acc1afffb967a5237a741948f"
+  }
+}

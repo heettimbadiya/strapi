@@ -1,0 +1,57 @@
+{
+  "kind": "collectionType",
+  "collectionName": "in_the_news",
+  "info": {
+    "singularName": "in-the-new",
+    "pluralName": "in-the-news",
+    "displayName": "In The News"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "newsType": {
+      "type": "enumeration",
+      "enum": [
+        "opinion",
+        "interview",
+        "other"
+      ]
+    },
+    "mediaType": {
+      "type": "enumeration",
+      "enum": [
+        "video",
+        "article"
+      ]
+    },
+    "mediaHouse": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "text"
+    },
+    "url": {
+      "type": "string",
+      "regex": "^(https?:\\/\\/)?([\\w-]+\\.)+[\\w-]+(\\/[\\w\\-./?%&=]*)?$"
+    },
+    "title": {
+      "type": "text"
+    },
+    "tags": {
+      "type": "component",
+      "component": "shared.tag-item",
+      "repeatable": true
+    },
+    "newsDate": {
+      "type": "date"
+    },
+    "companies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::company.company",
+      "mappedBy": "in_the_news"
+    }
+  }
+}

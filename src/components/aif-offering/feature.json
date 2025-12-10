@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_aif_offering_features",
+  "info": {
+    "displayName": "Feature"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "subValue": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

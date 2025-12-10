@@ -1,0 +1,72 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team_members",
+  "info": {
+    "singularName": "team-member",
+    "pluralName": "team-members",
+    "displayName": "Team Member"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "designation": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "attachmentDescription": {
+      "type": "string"
+    },
+    "attachment": {
+      "type": "component",
+      "component": "team-member.team-member-attachment",
+      "repeatable": false
+    },
+    "companies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::company.company",
+      "mappedBy": "team_members"
+    },
+    "isAboutTeam": {
+      "type": "boolean",
+      "default": false
+    },
+    "salutation": {
+      "type": "enumeration",
+      "enum": [
+        "Mr.",
+        "Mrs.",
+        "Ms."
+      ]
+    },
+    "aif_offerings": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::aif-offering.aif-offering",
+      "mappedBy": "fundManagers"
+    },
+    "investment_committees": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::investment-committee.investment-committee",
+      "mappedBy": "team_members"
+    }
+  }
+}

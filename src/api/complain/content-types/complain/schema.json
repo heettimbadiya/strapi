@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "complains",
+  "info": {
+    "singularName": "complain",
+    "pluralName": "complains",
+    "displayName": "Complain"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "internalDocs": {
+      "type": "component",
+      "component": "complains.complain-data",
+      "repeatable": true
+    },
+    "externalDocs": {
+      "type": "component",
+      "component": "complains.complain-data",
+      "repeatable": true
+    }
+  }
+}

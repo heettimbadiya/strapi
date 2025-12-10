@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_team_member_team_member_attachments",
+  "info": {
+    "displayName": "teamMemberAttachment"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

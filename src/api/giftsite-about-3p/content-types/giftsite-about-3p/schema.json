@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "giftsite_about_3ps",
+  "info": {
+    "singularName": "giftsite-about-3p",
+    "pluralName": "giftsite-about-3ps",
+    "displayName": "Giftsite About 3p"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": true
+    },
+    "ourTeam": {
+      "type": "component",
+      "component": "about.giftsite-team",
+      "repeatable": false
+    },
+    "partners": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    }
+  }
+}

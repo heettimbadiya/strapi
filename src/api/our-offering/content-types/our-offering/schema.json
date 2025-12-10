@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "our_offerings",
+  "info": {
+    "singularName": "our-offering",
+    "pluralName": "our-offerings",
+    "displayName": "Our Offering"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heading": {
+      "type": "text"
+    }
+  }
+}

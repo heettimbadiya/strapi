@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_aif_offering_fund_managers",
+  "info": {
+    "displayName": "Fund Manager",
+    "icon": "bold"
+  },
+  "options": {},
+  "attributes": {
+    "salutation": {
+      "type": "enumeration",
+      "enum": [
+        "Mr.",
+        "Mrs.",
+        "Ms."
+      ]
+    },
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

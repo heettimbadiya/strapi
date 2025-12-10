@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "aif_performance_reports",
+  "info": {
+    "singularName": "aif-performance-report",
+    "pluralName": "aif-performance-reports",
+    "displayName": "AIF Performance Report"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "publishDate": {
+      "type": "date"
+    }
+  }
+}

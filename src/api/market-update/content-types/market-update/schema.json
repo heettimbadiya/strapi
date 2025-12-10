@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "market_updates",
+  "info": {
+    "singularName": "market-update",
+    "pluralName": "market-updates",
+    "displayName": "Market Update"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "default": "Market Update"
+    },
+    "updateDate": {
+      "type": "date"
+    },
+    "attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "tags": {
+      "type": "component",
+      "component": "shared.tag-item",
+      "repeatable": true
+    },
+    "companies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::company.company",
+      "mappedBy": "market_updates"
+    }
+  }
+}

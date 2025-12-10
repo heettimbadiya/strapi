@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_about_giftsite_teams",
+  "info": {
+    "displayName": "giftsite-team"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "tagline": {
+      "type": "text"
+    },
+    "team": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::team-member.team-member"
+    }
+  },
+  "config": {}
+}

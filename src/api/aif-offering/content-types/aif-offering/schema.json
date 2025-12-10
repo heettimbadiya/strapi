@@ -1,0 +1,80 @@
+{
+  "kind": "collectionType",
+  "collectionName": "aif_offerings",
+  "info": {
+    "singularName": "aif-offering",
+    "pluralName": "aif-offerings",
+    "displayName": "AIF Offering"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "aum": {
+      "type": "string"
+    },
+    "aumDate": {
+      "type": "date"
+    },
+    "isGIFT": {
+      "type": "boolean"
+    },
+    "features": {
+      "type": "component",
+      "component": "aif-offering.feature",
+      "repeatable": true
+    },
+    "keyInformation": {
+      "type": "component",
+      "component": "aif-offering.key-information",
+      "repeatable": true
+    },
+    "objective": {
+      "type": "text"
+    },
+    "additionalNotes": {
+      "type": "component",
+      "component": "aif-offering.characteristic-line-item",
+      "repeatable": true
+    },
+    "investmentPhilosophy": {
+      "type": "text"
+    },
+    "portfolioCharacteristics": {
+      "type": "text"
+    },
+    "statusValue": {
+      "type": "enumeration",
+      "enum": [
+        "Open for Subscription",
+        "Closed for Subscription"
+      ]
+    },
+    "companies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::company.company",
+      "inversedBy": "aif_offerings"
+    },
+    "fpiRegistration": {
+      "type": "string"
+    },
+    "isSubscriptionButton": {
+      "type": "boolean",
+      "default": true
+    },
+    "order": {
+      "type": "string"
+    },
+    "fundManagers": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::team-member.team-member",
+      "inversedBy": "aif_offerings"
+    }
+  }
+}

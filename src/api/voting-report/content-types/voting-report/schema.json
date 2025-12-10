@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "voting_reports",
+  "info": {
+    "singularName": "voting-report",
+    "pluralName": "voting-reports",
+    "displayName": "Voting Report"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "disclosure": {
+      "type": "string"
+    },
+    "publishedOn": {
+      "type": "date"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

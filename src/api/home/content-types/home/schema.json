@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "offering": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "latestNews": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "latestInsight": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "partner": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    }
+  }
+}

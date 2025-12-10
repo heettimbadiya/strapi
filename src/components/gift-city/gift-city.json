@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_gift_city_gift_cities",
+  "info": {
+    "displayName": "giftCity"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "value": {
+      "type": "component",
+      "component": "shared.details",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

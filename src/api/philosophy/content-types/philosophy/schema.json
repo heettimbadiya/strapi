@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "philosophies",
+  "info": {
+    "singularName": "philosophy",
+    "pluralName": "philosophies",
+    "displayName": "Philosophy"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "introList": {
+      "type": "component",
+      "component": "about.our-team",
+      "repeatable": true
+    }
+  }
+}

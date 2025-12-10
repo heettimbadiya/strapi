@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_company_email_contacts",
+  "info": {
+    "displayName": "email"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "email"
+    }
+  },
+  "config": {}
+}

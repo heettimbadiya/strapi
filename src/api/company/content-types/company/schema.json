@@ -1,0 +1,127 @@
+{
+  "kind": "collectionType",
+  "collectionName": "companies",
+  "info": {
+    "singularName": "company",
+    "pluralName": "companies",
+    "displayName": "Company"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "address": {
+      "type": "component",
+      "component": "shared.address",
+      "repeatable": false
+    },
+    "CIN": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "SEBIRegNumber": {
+      "type": "string"
+    },
+    "aifName": {
+      "type": "string"
+    },
+    "website_setting": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::website-setting.website-setting",
+      "mappedBy": "company"
+    },
+    "pages": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::page.page",
+      "mappedBy": "company"
+    },
+    "email": {
+      "type": "component",
+      "component": "company.email-contact",
+      "repeatable": true
+    },
+    "phoneNumber": {
+      "type": "component",
+      "component": "company.phone-number",
+      "repeatable": true
+    },
+    "IFSCA_Registration_No": {
+      "type": "string"
+    },
+    "FPI_Registration": {
+      "type": "string"
+    },
+    "FPI_Registration_No": {
+      "type": "string"
+    },
+    "socialLinks": {
+      "type": "component",
+      "component": "company.social-links",
+      "repeatable": true
+    },
+    "partners": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::partner.partner",
+      "inversedBy": "companies"
+    },
+    "investor_letters": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::investor-letter.investor-letter",
+      "inversedBy": "companies"
+    },
+    "market_updates": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::market-update.market-update",
+      "inversedBy": "companies"
+    },
+    "in_the_news": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::in-the-new.in-the-new",
+      "inversedBy": "companies"
+    },
+    "aif_offerings": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::aif-offering.aif-offering",
+      "mappedBy": "companies"
+    },
+    "team_members": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::team-member.team-member",
+      "inversedBy": "companies"
+    },
+    "investment_committees": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::investment-committee.investment-committee",
+      "mappedBy": "companies"
+    }
+  }
+}

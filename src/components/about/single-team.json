@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_single_teams",
+  "info": {
+    "displayName": "single-team"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "role": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

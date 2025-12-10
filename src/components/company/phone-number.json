@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_company_phone_numbers",
+  "info": {
+    "displayName": "phoneNumber"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string",
+      "pluginOptions": {
+        "strapi-phone-validator-5": {
+          "region": "IN",
+          "strict": true,
+          "international": true
+        }
+      }
+    }
+  },
+  "config": {}
+}

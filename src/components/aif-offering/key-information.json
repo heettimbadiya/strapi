@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_aif_offering_key_informations",
+  "info": {
+    "displayName": "Key Information",
+    "icon": "bold"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "subValue": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

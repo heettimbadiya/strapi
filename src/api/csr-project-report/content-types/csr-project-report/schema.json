@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "csr_project_reports",
+  "info": {
+    "singularName": "csr-project-report",
+    "pluralName": "csr-project-reports",
+    "displayName": "CSR Project Report"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "disclosure": {
+      "type": "string"
+    },
+    "publishedOn": {
+      "type": "date"
+    },
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

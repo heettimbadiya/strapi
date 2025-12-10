@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_aif_offering_characteristic_line_items",
+  "info": {
+    "displayName": "CharacteristicLineItem"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

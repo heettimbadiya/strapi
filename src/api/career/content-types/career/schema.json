@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "careers",
+  "info": {
+    "singularName": "career",
+    "pluralName": "careers",
+    "displayName": "Career"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "text"
+    },
+    "email": {
+      "type": "email"
+    },
+    "pageHeading": {
+      "type": "text"
+    }
+  }
+}

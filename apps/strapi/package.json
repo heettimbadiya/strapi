@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "strapi-phone-validator-5": "^1.0.0"
+  }
+}

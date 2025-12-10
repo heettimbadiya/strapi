@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_3ps",
+  "info": {
+    "singularName": "about-3p",
+    "pluralName": "about-3ps",
+    "displayName": "About 3p"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": true
+    },
+    "ourTeam": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    },
+    "partner": {
+      "type": "component",
+      "component": "shared.hero",
+      "repeatable": false
+    }
+  }
+}
